@@ -1,0 +1,27 @@
+
+{
+  "short_name": "Fluxapp",
+  "name": "Fluxapp Adega Online",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5968/5968204.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5968/5968204.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#020617",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#020617",
+  "description": "Gerenciamento fluido de adega e suporte com IA.",
+  "orientation": "portrait-primary",
+  "categories": ["shopping", "food"]
+}
